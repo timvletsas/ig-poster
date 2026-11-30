@@ -1227,7 +1227,21 @@
           "title": "Rick and Morty Fan Art"
         }
       ],
-      "vote_story": "18099653696651652"
+      "vote_story": "18099653696651652",
+      "results_id": "18092211998703293",
+      "winners": [
+        "mwmgmpqsuhn8",
+        "mwmgnas5k1l4",
+        "mwmgo1igizlz"
+      ],
+      "votes": [
+        0,
+        6,
+        3,
+        1,
+        0
+      ],
+      "ranked_by": "votes"
     }
   }
 }
