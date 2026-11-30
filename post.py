@@ -280,15 +280,27 @@ def run_cycle(q, cyc):
         except Exception as e:
             log("  vote story failed:", e)
         return {wk: state}
-    # ---- Sunday results
-    if now.weekday() == 6 and at_or_after(cfg.get("sun", "09:00")) and state.get("vote_id") and not state.get("results_id"):
+    # ---- Sunday results (Monday: catch up if Sunday failed)
+    if now.weekday() == 0:
+        import datetime as _dt
+        pwk = week_key(now - _dt.timedelta(days=1)); ps = dict(cyc.get(pwk) or {})
+        if ps.get("vote_id") and not ps.get("results_id"):
+            log("  catch-up: posting last week's results")
+            wk, state, folder = pwk, ps, f"media/cycle/{pwk}"
+            os.makedirs(folder, exist_ok=True)
+    if (now.weekday() == 6 and at_or_after(cfg.get("sun", "09:00")) or now.weekday() == 0) and state.get("vote_id") and not state.get("results_id"):
         noms = state["nominees"]; n = len(noms)
         votes = count_votes(state["vote_id"], n)
         eng = [engagement(x["media_id"]) if x.get("media_id") else 0 for x in noms]
         use_votes = votes is not None and sum(votes) >= 5
         score = [(votes[i] if use_votes else 0) * 100000 + eng[i] for i in range(n)]
         order = sorted(range(n), key=lambda i: -score[i])[:3]
-        win = [noms[i] for i in order]
+        win = [dict(noms[i]) for i in order]
+        for w in win:   # frames of video posts are not kept between runs: rebuild
+            if not (w.get("src") and os.path.exists(w["src"])):
+                p = next((x for x in q.get("posts", q.get("queue", [])) if x.get("id") == w.get("id")), None)
+                w["src"] = art_src(p) if p else None
+        win = [w for w in win if w.get("src")]
         srcs = [w["src"] for w in win]; shorts = [spot.short(w["artist"]) for w in win]
         pod = f"{folder}/podium.jpg"; pod_tags = None
         if os.path.exists(spot.PODIUM_TPL):
