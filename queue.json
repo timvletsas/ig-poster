@@ -109,16 +109,20 @@
       "id": "mwmgn5o11lw0",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgn5o11lw0/s_cover.jpg",
         "media/mwmgn5o11lw0/1.jpg",
         "media/mwmgn5o11lw0/2.jpg",
         "media/mwmgn5o11lw0/3.jpg",
-        "media/mwmgn5o11lw0/4.jpg"
+        "media/mwmgn5o11lw0/4.jpg",
+        "media/mwmgn5o11lw0/s_detail1.jpg",
+        "media/mwmgn5o11lw0/s_detail2.jpg",
+        "media/mwmgn5o11lw0/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“El Maestro Solar”\n\nRate this artwork from 1 to 10 👇\n\nSome artists just make it look easy 😮‍💨\n\n🎨 @elias_villagomez\n\n👑 Want your 3D art featured here? Send us a message 📩\n\n#3droyals #3dcharacter #substancepainter #characterdesign #fantasyart",
+      "caption": "🏆 Nominee 1 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“El Maestro Solar”\n\nRate this artwork from 1 to 10 👇\n\nSome artists just make it look easy 😮‍💨\n\n🎨 @elias_villagomez\n\n👑 Want your 3D art featured here? Send us a message 📩\n\n#3droyals #3dcharacter #substancepainter #characterdesign #fantasyart",
       "artist": "@elias_villagomez",
       "category": "Characters",
       "scheduled_at": "2026-11-30T07:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:34:15.529Z",
       "tag_artist": true,
       "collab": true,
@@ -134,7 +138,11 @@
       "spotlight": {
         "title": "El Maestro Solar"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-11-30T07:01:12.825802Z",
+      "ig_media_id": "18157281334530400",
+      "permalink": "https://www.instagram.com/p/DgW0qU8kkiR/",
+      "error": null
     },
     {
       "id": "mwmgnas5k1l4",
