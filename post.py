@@ -472,7 +472,16 @@ def main():
            and datetime.datetime.fromisoformat(p["scheduled_at"].replace("Z", "+00:00")) <= now]
     due.sort(key=lambda p: p["scheduled_at"])
     results = {}
+    try:
+        aliases = json.load(open("artist_aliases.json", encoding="utf-8"))
+    except Exception:
+        aliases = {}
     for p in due[:MAX_PER_RUN]:
+        if aliases:   # corrected IG handles: swap old tag everywhere in the post
+            raw = json.dumps(p, ensure_ascii=False)
+            for old_h, new_h in aliases.items():
+                raw = re.sub(re.escape(old_h.lstrip("@")) + r"(?![A-Za-z0-9._])", new_h.lstrip("@"), raw, flags=re.I)
+            p.clear(); p.update(json.loads(raw))
         log(f"Publishing {p['id']} ({p['type']})")
         num = week_no(q["posts"], sum(1 for r in results.values() if r["status"] == "posted"))
         if "{week_no}" in p.get("caption", ""):
