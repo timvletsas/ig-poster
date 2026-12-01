@@ -187,18 +187,21 @@
       "id": "mwmgngdmgnuh",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgngdmgnuh/s_cover.jpg",
         "media/mwmgngdmgnuh/1.jpg",
         "media/mwmgngdmgnuh/2.jpg",
         "media/mwmgngdmgnuh/3.jpg",
         "media/mwmgngdmgnuh/4.jpg",
         "media/mwmgngdmgnuh/5.jpg",
-        "media/mwmgngdmgnuh/6.jpg"
+        "media/mwmgngdmgnuh/6.jpg",
+        "media/mwmgngdmgnuh/s_detail1.jpg",
+        "media/mwmgngdmgnuh/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Edward Scissorhands”\n\nSave this for inspiration 📌\n\nHard work you can see. Show the artist some love 🙌\n\n🎨 Jordi Soriano in artstation\n\n🎨 Are you a 3D artist and want to be featured? Send us a DM 📩\n\n#3droyals #3dcharacter #3dmodeling #3ddesign #3dart",
+      "caption": "🏆 Nominee 2 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Edward Scissorhands”\n\nSave this for inspiration 📌\n\nHard work you can see. Show the artist some love 🙌\n\n🎨 Jordi Soriano in artstation\n\n🎨 Are you a 3D artist and want to be featured? Send us a DM 📩\n\n#3droyals #3dcharacter #3dmodeling #3ddesign #3dart",
       "artist": "@Jordi Soriano",
       "category": "Characters",
       "scheduled_at": "2026-12-01T10:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:34:29.650Z",
       "tag_artist": false,
       "collab": true,
@@ -216,7 +219,11 @@
       "spotlight": {
         "title": "Edward Scissorhands"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-01T10:01:05.833185Z",
+      "ig_media_id": "18151801561602204",
+      "permalink": "https://www.instagram.com/p/DgZt_X8Ek1b/",
+      "error": null
     },
     {
       "id": "mwmgnng0gw4a",
