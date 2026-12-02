@@ -328,15 +328,18 @@
     },
     {
       "id": "mwmgo4m6akjx",
-      "type": "IMAGE",
+      "type": "CAROUSEL",
       "media": [
-        "media/mwmgo4m6akjx/1.jpg"
+        "media/mwmgo4m6akjx/s_cover.jpg",
+        "media/mwmgo4m6akjx/1.jpg",
+        "media/mwmgo4m6akjx/s_detail1.jpg",
+        "media/mwmgo4m6akjx/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Mosquiro”\n\nWant to see more from this artist? Let us know 👇\n\nThis is what talent looks like in 3D ✨\n\n🎨 @gordei2d\n\n🎨 Are you a 3D artist and want to be featured? Send us a DM 📩\n\n#3droyals #characterdesign #3dartwork #3dart #digitalart",
+      "caption": "🏆 Nominee 3 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Mosquiro”\n\nWant to see more from this artist? Let us know 👇\n\nThis is what talent looks like in 3D ✨\n\n🎨 @gordei2d\n\n🎨 Are you a 3D artist and want to be featured? Send us a DM 📩\n\n#3droyals #characterdesign #3dartwork #3dart #digitalart",
       "artist": "@gordei2d",
       "category": "Characters",
       "scheduled_at": "2026-12-02T06:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:35:00.454Z",
       "tag_artist": true,
       "collab": true,
@@ -349,7 +352,11 @@
       "spotlight": {
         "title": "Mosquiro"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-02T06:01:04.210861Z",
+      "ig_media_id": "17992542830874358",
+      "permalink": "https://www.instagram.com/p/Dgb3R_xjcvo/",
+      "error": null
     },
     {
       "id": "mwmgo7v0uoeo",
