@@ -1,0 +1,10 @@
+name: delete-media
+on: workflow_dispatch
+jobs:
+  del:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          curl -s -X DELETE "https://graph.facebook.com/v24.0/17992542830874358?access_token=$IG_TOKEN"; echo
