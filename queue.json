@@ -455,17 +455,20 @@
       "id": "mwmgoqt0454y",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgoqt0454y/s_cover.jpg",
         "media/mwmgoqt0454y/1.jpg",
         "media/mwmgoqt0454y/2.jpg",
         "media/mwmgoqt0454y/3.jpg",
         "media/mwmgoqt0454y/4.jpg",
-        "media/mwmgoqt0454y/5.jpg"
+        "media/mwmgoqt0454y/5.jpg",
+        "media/mwmgoqt0454y/s_detail1.jpg",
+        "media/mwmgoqt0454y/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Pirate Girl”\n\nTag a friend who needs to see this 👀\n\nIncredible craftsmanship in every detail 🔥\n\n🎨 @blvke.3d\n\n🎨 Are you a 3D artist and want to be featured? Send us a DM 📩\n\n#3droyals #3dcharacter #cgart #3ddesign #3dartist",
+      "caption": "🏆 Nominee 3 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Pirate Girl”\n\nTag a friend who needs to see this 👀\n\nIncredible craftsmanship in every detail 🔥\n\n🎨 @blvke.3d\n\n🎨 Are you a 3D artist and want to be featured? Send us a DM 📩\n\n#3droyals #3dcharacter #cgart #3ddesign #3dartist",
       "artist": "@blvke.3d",
       "category": "Characters",
       "scheduled_at": "2026-12-02T09:36:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:35:29.754Z",
       "tag_artist": true,
       "collab": true,
@@ -482,7 +485,11 @@
       "spotlight": {
         "title": "Pirate Girl"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-02T09:37:39.221685Z",
+      "ig_media_id": "18094368122244956",
+      "permalink": "https://www.instagram.com/p/DgcQFK4pZiw/",
+      "error": null
     },
     {
       "id": "mwmgoxjvtb9a",
