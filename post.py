@@ -95,6 +95,59 @@ def nominee_no(q=None):
     return min(5, local_now().weekday() + 1)
 
 
+def _artist_key(a):
+    try:
+        al = json.load(open("artist_aliases.json", encoding="utf-8"))
+    except Exception:
+        al = {}
+    a = (a or "").strip()
+    a = al.get(a, a)
+    return a.lstrip("@").strip().lower()
+
+
+def rebalance(q):
+    """Re-order upcoming spotlight posts over the same time slots so an artist never
+    appears twice in one week, and ideally only every 3+ weeks. Keeps slot times;
+    only swaps which post goes in which slot. Posts due within 2 hours stay put."""
+    if os.environ.get("QUEUE_FILE", "queue.json") != "queue.json":
+        return {}
+    tz = local_now().tzinfo
+    utc = datetime.datetime.now(datetime.timezone.utc)
+    pt = lambda s: datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    wk = lambda d: (lambda c: c[0] * 53 + c[1])(d.astimezone(tz).isocalendar())
+    hist = {}   # artist -> set of week numbers already used (posted or locked)
+    for p in q["posts"]:
+        if p.get("status") == "posted" and p.get("posted_at"):
+            hist.setdefault(_artist_key(p.get("artist")), set()).add(wk(pt(p["posted_at"])))
+    pool = sorted([p for p in q["posts"] if p.get("status") == "scheduled" and (p.get("spot") or p.get("nominee"))],
+                  key=lambda p: p["scheduled_at"])
+    locked = [p for p in pool if pt(p["scheduled_at"]) <= utc + datetime.timedelta(hours=2)]
+    free = [p for p in pool if p not in locked]
+    for p in locked:
+        hist.setdefault(_artist_key(p.get("artist")), set()).add(wk(pt(p["scheduled_at"])))
+    slots = [p["scheduled_at"] for p in free]
+    order, left = [], list(free)
+    for s in slots:
+        w = wk(pt(s)); pick = None
+        for gap in (3, 2, 1, 0):   # 3+ weeks apart, then 2, then just not same week, then anything
+            for p in left:
+                used = hist.get(_artist_key(p.get("artist")), set())
+                if all(abs(w - u) >= gap for u in used) if gap else True:
+                    pick = p; break
+            if pick:
+                break
+        left.remove(pick); order.append(pick)
+        hist.setdefault(_artist_key(pick.get("artist")), set()).add(w)
+    moves = {}
+    for p, s in zip(order, slots):
+        if p["scheduled_at"] != s:
+            p["scheduled_at"] = s
+            moves[p["id"]] = {"scheduled_at": s}
+    if moves:
+        log(f"Rebalanced {len(moves)} posts so artists don't repeat close together")
+    return moves
+
+
 def fill_gaps(q):
     """If a past weekday (Mon-Fri) this week has no published post (e.g. a post was
     removed or moved), publish the next scheduled post now and move every later post
@@ -509,6 +562,11 @@ def main():
         gap_moves = fill_gaps(q)
     except Exception as e:
         gap_moves = {}; log("Gap check error:", e)
+    try:
+        for k, v in rebalance(q).items():
+            gap_moves.setdefault(k, {}).update(v)
+    except Exception as e:
+        log("Rebalance error:", e)
     now = datetime.datetime.now(datetime.timezone.utc)
     due = [p for p in q["posts"] if p.get("status") == "scheduled"
            and datetime.datetime.fromisoformat(p["scheduled_at"].replace("Z", "+00:00")) <= now]
