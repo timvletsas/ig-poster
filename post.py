@@ -116,8 +116,10 @@ def fill_gaps(q):
     if not missing or posted_today:
         return {}
     sched = sorted([p for p in q["posts"] if p.get("status") == "scheduled"], key=lambda p: p["scheduled_at"])
-    if not sched:
-        return False
+    utc = datetime.datetime.now(datetime.timezone.utc)
+    if not sched or any(p.get("status") == "failed" for p in q["posts"] if p.get("scheduled_at", "") >= str(monday)) \
+            or datetime.datetime.fromisoformat(sched[0]["scheduled_at"].replace("Z", "+00:00")) <= utc:
+        return {}   # something is already due/failed: let it run, don't shift again
     times = [p["scheduled_at"] for p in sched]
     sched[0]["scheduled_at"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:00.000Z")
     for i in range(1, len(sched)):
