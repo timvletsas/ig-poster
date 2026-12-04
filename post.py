@@ -85,9 +85,45 @@ def local_now():
         return datetime.datetime.now(datetime.timezone.utc)
 
 
-def nominee_no():
-    """Mon=1 ... Fri=5 (Greece time)."""
+def nominee_no(q=None):
+    """Next nominee number this week (posted nominees + 1, max 5); falls back to weekday."""
+    if q is not None:
+        try:
+            return min(5, len(week_nominees(q)) + 1)
+        except Exception:
+            pass
     return min(5, local_now().weekday() + 1)
+
+
+def fill_gaps(q):
+    """If a past weekday (Mon-Fri) this week has no published post (e.g. a post was
+    removed or moved), publish the next scheduled post now and move every later post
+    up one slot, so the week still gets 5 nominees and no day stays empty."""
+    if os.environ.get("QUEUE_FILE", "queue.json") != "queue.json":
+        return {}
+    now = local_now()
+    if now.weekday() > 4:
+        return {}
+    monday = (now - datetime.timedelta(days=now.weekday())).date()
+    done = set()
+    for p in q["posts"]:
+        if p.get("status") == "posted" and p.get("posted_at"):
+            t = datetime.datetime.fromisoformat(p["posted_at"].replace("Z", "+00:00")).astimezone(now.tzinfo).date()
+            done.add(t)
+    missing = [monday + datetime.timedelta(days=d) for d in range(now.weekday())
+               if monday + datetime.timedelta(days=d) not in done]
+    posted_today = now.date() in done
+    if not missing or posted_today:
+        return {}
+    sched = sorted([p for p in q["posts"] if p.get("status") == "scheduled"], key=lambda p: p["scheduled_at"])
+    if not sched:
+        return False
+    times = [p["scheduled_at"] for p in sched]
+    sched[0]["scheduled_at"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:00.000Z")
+    for i in range(1, len(sched)):
+        sched[i]["scheduled_at"] = times[i - 1]
+    log(f"Gap on {missing[0]}: posting {sched[0]['id']} now, later posts moved up one slot")
+    return {p["id"]: {"scheduled_at": p["scheduled_at"]} for p in sched}
 
 
 def push_files(paths, msg):
@@ -467,11 +503,15 @@ def main():
     except Exception as e:
         log("Stats snapshot error:", e)
     q = json.load(open(QUEUE, encoding="utf-8"))
+    try:
+        gap_moves = fill_gaps(q)
+    except Exception as e:
+        gap_moves = {}; log("Gap check error:", e)
     now = datetime.datetime.now(datetime.timezone.utc)
     due = [p for p in q["posts"] if p.get("status") == "scheduled"
            and datetime.datetime.fromisoformat(p["scheduled_at"].replace("Z", "+00:00")) <= now]
     due.sort(key=lambda p: p["scheduled_at"])
-    results = {}
+    results = dict(gap_moves)
     try:
         aliases = json.load(open("artist_aliases.json", encoding="utf-8"))
     except Exception:
@@ -483,11 +523,11 @@ def main():
                 raw = re.sub(re.escape(old_h.lstrip("@")) + r"(?![A-Za-z0-9._])", new_h.lstrip("@"), raw, flags=re.I)
             p.clear(); p.update(json.loads(raw))
         log(f"Publishing {p['id']} ({p['type']})")
-        num = week_no(q["posts"], sum(1 for r in results.values() if r["status"] == "posted"))
+        num = week_no(q["posts"], sum(1 for r in results.values() if r.get("status") == "posted"))
         if "{week_no}" in p.get("caption", ""):
             p["caption"] = p["caption"].replace("{week_no}", str(num))
         if "{nominee_no}" in p.get("caption", ""):
-            p["caption"] = p["caption"].replace("{nominee_no}", str(nominee_no()))
+            p["caption"] = p["caption"].replace("{nominee_no}", str(nominee_no(q)))
         if p.get("spot") and p["type"] in ("IMAGE", "CAROUSEL"):
             try:
                 build_spot(p)
@@ -503,10 +543,10 @@ def main():
                     mid, link = publish(p, with_tags=False)
                 else:
                     raise
-            results[p["id"]] = {"status": "posted", "posted_at": stamp, "ig_media_id": mid, "permalink": link, "error": None, "caption": p.get("caption", ""), "media": p.get("media"), "type": p.get("type")}
+            results[p["id"]] = {**results.get(p["id"], {}), "status": "posted", "posted_at": stamp, "ig_media_id": mid, "permalink": link, "error": None, "caption": p.get("caption", ""), "media": p.get("media"), "type": p.get("type")}
             log("  posted:", link)
         except Exception as e:
-            results[p["id"]] = {"status": "failed", "error": str(e), "failed_at": stamp}
+            results[p["id"]] = {**results.get(p["id"], {}), "status": "failed", "error": str(e), "failed_at": stamp}
             log("  FAILED:", e)
     if not due:
         log("Nothing due.")
@@ -519,7 +559,7 @@ def main():
     except Exception as e:
         log("Cycle error:", e)
     save(results, stats, cyc_update)
-    if any(r["status"] == "failed" for r in results.values()):
+    if any(r.get("status") == "failed" for r in results.values()):
         sys.exit(1)
 
 
