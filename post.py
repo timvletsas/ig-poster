@@ -141,7 +141,7 @@ def push_files(paths, msg):
     raise RuntimeError("could not push generated images")
 
 
-def build_spot(post):
+def build_spot(post, q=None):
     """Nominee cover + artist slides + close-ups + 'vote on Saturday' end card."""
     import spot
     from PIL import Image
@@ -152,7 +152,7 @@ def build_spot(post):
     folder = os.path.dirname(src)
     with Image.open(src) as im:
         ratio = im.width / im.height
-    num = nominee_no()
+    num = nominee_no(q)
     sp = post.get("spotlight") or {}
     cover, end = os.path.join(folder, "s_cover.jpg"), os.path.join(folder, "s_end.jpg")
     spot.nominee_cover(src, cover, num, sp.get("title", ""), post.get("artist", ""))
@@ -532,7 +532,7 @@ def main():
             p["caption"] = p["caption"].replace("{nominee_no}", str(nominee_no(q)))
         if p.get("spot") and p["type"] in ("IMAGE", "CAROUSEL"):
             try:
-                build_spot(p)
+                build_spot(p, q)
             except Exception as e:
                 log("  spotlight slides failed, posting the artwork only:", e)
         stamp = now.isoformat().replace("+00:00", "Z")
