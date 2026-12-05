@@ -1271,6 +1271,40 @@
         0
       ],
       "ranked_by": "votes"
+    },
+    "2026-W49": {
+      "vote_id": "17923993971463900",
+      "nominees": [
+        {
+          "id": "mwmgn5o11lw0",
+          "artist": "@pichichix",
+          "src": "media/mwmgn5o11lw0/1.jpg",
+          "media_id": "18157281334530400",
+          "title": "El Maestro Solar"
+        },
+        {
+          "id": "mwmgngdmgnuh",
+          "artist": "@Jordi Soriano",
+          "src": "media/mwmgngdmgnuh/1.jpg",
+          "media_id": "18151801561602204",
+          "title": "Edward Scissorhands"
+        },
+        {
+          "id": "mwmgoqt0454y",
+          "artist": "@blvke.3d",
+          "src": "media/mwmgoqt0454y/1.jpg",
+          "media_id": "18094368122244956",
+          "title": "Pirate Girl"
+        },
+        {
+          "id": "mwmgolk88fwd",
+          "artist": "@sina_piruzfar",
+          "src": "media/mwmgolk88fwd/1.jpg",
+          "media_id": "18358054558280402",
+          "title": "BlueBeard - 3D Stylized Character"
+        }
+      ],
+      "vote_story": "17980019778153859"
     }
   }
 }
