@@ -502,17 +502,20 @@
       "id": "mwmgoxjvtb9a",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgoxjvtb9a/s_cover.jpg",
         "media/mwmgoxjvtb9a/1.jpg",
         "media/mwmgoxjvtb9a/2.jpg",
         "media/mwmgoxjvtb9a/3.jpg",
         "media/mwmgoxjvtb9a/4.jpg",
-        "media/mwmgoxjvtb9a/5.jpg"
+        "media/mwmgoxjvtb9a/5.jpg",
+        "media/mwmgoxjvtb9a/s_detail1.jpg",
+        "media/mwmgoxjvtb9a/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Xanthe - The Blood of Dawnwalker”\n\nDrop a 🔥 if this deserves more attention\n\nTalent on another level. Follow for more like this 🚀\n\n🎨 Thomas Sykutera on Artstation\n\n📩 3D artist? DM us your work to get featured on our page!\n\n#3droyals #characterdesign #3drender #3dart #3dcommunity",
+      "caption": "🏆 Nominee 1 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Xanthe - The Blood of Dawnwalker”\n\nDrop a 🔥 if this deserves more attention\n\nTalent on another level. Follow for more like this 🚀\n\n🎨 Thomas Sykutera on Artstation\n\n📩 3D artist? DM us your work to get featured on our page!\n\n#3droyals #characterdesign #3drender #3dart #3dcommunity",
       "artist": "@Thomas Sykutera",
       "category": "Characters",
       "scheduled_at": "2026-12-07T07:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:35:38.145Z",
       "tag_artist": true,
       "collab": true,
@@ -529,7 +532,11 @@
       "spotlight": {
         "title": "Xanthe - The Blood of Dawnwalker"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-07T07:01:13.630063Z",
+      "ig_media_id": "18017227133993988",
+      "permalink": "https://www.instagram.com/p/Dgo2M3zDw2x/",
+      "error": null
     },
     {
       "id": "mwmgp3bks4hm",
