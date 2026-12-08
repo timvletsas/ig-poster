@@ -542,17 +542,21 @@
       "id": "mwmgp3bks4hm",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgp3bks4hm/s_cover.jpg",
         "media/mwmgp3bks4hm/1.jpg",
         "media/mwmgp3bks4hm/2.jpg",
         "media/mwmgp3bks4hm/3.jpg",
         "media/mwmgp3bks4hm/4.jpg",
-        "media/mwmgp3bks4hm/5.jpg"
+        "media/mwmgp3bks4hm/5.jpg",
+        "media/mwmgp3bks4hm/s_detail1.jpg",
+        "media/mwmgp3bks4hm/s_detail2.jpg",
+        "media/mwmgp3bks4hm/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Table for four”\n\nDescribe this in one word 👇\n\nWanna see more cool stuff made by pure skill and talent? Follow us!\n\n🎨 @valmulas.art\n\n👑 Want your 3D art featured here? Send us a message 📩\n\n#3droyals #characterdesign #cgart #3dmodel #3dartwork",
+      "caption": "🏆 Nominee 2 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Table for four”\n\nDescribe this in one word 👇\n\nWanna see more cool stuff made by pure skill and talent? Follow us!\n\n🎨 @valmulas.art\n\n👑 Want your 3D art featured here? Send us a message 📩\n\n#3droyals #characterdesign #cgart #3dmodel #3dartwork",
       "artist": "@valmulas.art",
       "category": "Characters",
       "scheduled_at": "2026-12-08T10:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:35:45.643Z",
       "tag_artist": true,
       "collab": true,
@@ -569,7 +573,11 @@
       "spotlight": {
         "title": "Table for four"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-08T10:01:04.005411Z",
+      "ig_media_id": "18137719346509113",
+      "permalink": "https://www.instagram.com/p/Dgrvm-moeZP/",
+      "error": null
     },
     {
       "id": "mwmgp9q43tls",
