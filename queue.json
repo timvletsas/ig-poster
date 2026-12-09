@@ -610,15 +610,19 @@
     },
     {
       "id": "mwmgpf8us3kp",
-      "type": "IMAGE",
+      "type": "CAROUSEL",
       "media": [
-        "media/mwmgpf8us3kp/1.jpg"
+        "media/mwmgpf8us3kp/s_cover.jpg",
+        "media/mwmgpf8us3kp/1.jpg",
+        "media/mwmgpf8us3kp/s_detail1.jpg",
+        "media/mwmgpf8us3kp/s_detail2.jpg",
+        "media/mwmgpf8us3kp/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Chuckie Finster - portrait”\n\nHit 🔥 or ❄️ in the comments 👇\n\nSome artists just make it look easy 😮‍💨\n\n🎨 @Pawel Swierczynski on artstation\n\n🎨 Are you a 3D artist and want to be featured? Send us a DM 📩\n\n#3droyals #3dcharacter #digitalart #3dmodeling #3dcommunity",
+      "caption": "🏆 Nominee 3 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Chuckie Finster - portrait”\n\nHit 🔥 or ❄️ in the comments 👇\n\nSome artists just make it look easy 😮‍💨\n\n🎨 @Pawel Swierczynski on artstation\n\n🎨 Are you a 3D artist and want to be featured? Send us a DM 📩\n\n#3droyals #3dcharacter #digitalart #3dmodeling #3dcommunity",
       "artist": "@Pawel Swierczynski",
       "category": "Characters",
       "scheduled_at": "2026-12-09T06:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:36:00.850Z",
       "tag_artist": true,
       "collab": true,
@@ -631,7 +635,11 @@
       "spotlight": {
         "title": "Chuckie Finster - portrait"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-09T06:00:59.308320Z",
+      "ig_media_id": "18140246764632372",
+      "permalink": "https://www.instagram.com/p/Dgt43jADuzo/",
+      "error": null
     },
     {
       "id": "mwmgpidjkje0",
