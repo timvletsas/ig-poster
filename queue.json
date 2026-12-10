@@ -645,17 +645,21 @@
       "id": "mwmgpidjkje0",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgpidjkje0/s_cover.jpg",
         "media/mwmgpidjkje0/1.jpg",
         "media/mwmgpidjkje0/2.jpg",
         "media/mwmgpidjkje0/3.jpg",
         "media/mwmgpidjkje0/4.jpg",
-        "media/mwmgpidjkje0/5.mp4"
+        "media/mwmgpidjkje0/5.mp4",
+        "media/mwmgpidjkje0/s_detail1.jpg",
+        "media/mwmgpidjkje0/s_detail2.jpg",
+        "media/mwmgpidjkje0/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\nOn a scale of 1–10, how good is this? 👇\n\nFeaturing the best 3D artists out there. Follow so you never miss one 👑\n\n🎨 @嗦两口粉 in artstation\n\n📩 3D artist? DM us your work to get featured on our page!\n\n#3droyals #3dcharacter #3dart #3dmodel #3ddesign",
+      "caption": "🏆 Nominee 4 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\nOn a scale of 1–10, how good is this? 👇\n\nFeaturing the best 3D artists out there. Follow so you never miss one 👑\n\n🎨 @嗦两口粉 in artstation\n\n📩 3D artist? DM us your work to get featured on our page!\n\n#3droyals #3dcharacter #3dart #3dmodel #3ddesign",
       "artist": "@嗦两口粉",
       "category": "Characters",
       "scheduled_at": "2026-12-10T06:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:36:05.309Z",
       "tag_artist": true,
       "collab": true,
@@ -672,7 +676,11 @@
       "spotlight": {
         "title": ""
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-10T06:01:00.064848Z",
+      "ig_media_id": "17942848326399804",
+      "permalink": "https://www.instagram.com/p/Dgwdu15gDL9/",
+      "error": null
     },
     {
       "id": "mwmgpp6rns50",
