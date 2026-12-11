@@ -808,16 +808,20 @@
       "id": "mwmgqaov3guv",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgqaov3guv/s_cover.jpg",
         "media/mwmgqaov3guv/1.jpg",
         "media/mwmgqaov3guv/2.jpg",
         "media/mwmgqaov3guv/3.jpg",
-        "media/mwmgqaov3guv/4.jpg"
+        "media/mwmgqaov3guv/4.jpg",
+        "media/mwmgqaov3guv/s_detail1.jpg",
+        "media/mwmgqaov3guv/s_detail2.jpg",
+        "media/mwmgqaov3guv/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Ramon and the Dinos”\n\nDescribe this in one word 👇\n\nCreativity and skill at its best 🔥\n\n🎨 @lucascordda\n\n👑 Want your 3D art featured here? Send us a message 📩\n\n#3droyals #characterdesign #3dmodel #3ddesign #3dartwork",
+      "caption": "🏆 Nominee 5 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Ramon and the Dinos”\n\nDescribe this in one word 👇\n\nCreativity and skill at its best 🔥\n\n🎨 @lucascordda\n\n👑 Want your 3D art featured here? Send us a message 📩\n\n#3droyals #characterdesign #3dmodel #3ddesign #3dartwork",
       "artist": "@lucascordda",
       "category": "Characters",
       "scheduled_at": "2026-12-11T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:36:41.787Z",
       "tag_artist": true,
       "collab": true,
@@ -833,7 +837,11 @@
       "spotlight": {
         "title": "Ramon and the Dinos"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-11T20:01:24.629386Z",
+      "ig_media_id": "18123352889582946",
+      "permalink": "https://www.instagram.com/p/Dg0itWyD9x2/",
+      "error": null
     },
     {
       "id": "mwmgqfmi5lav",
