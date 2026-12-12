@@ -1357,6 +1357,47 @@
         0
       ],
       "ranked_by": "votes"
+    },
+    "2026-W50": {
+      "vote_id": "17907081096375445",
+      "nominees": [
+        {
+          "id": "mwmgoxjvtb9a",
+          "artist": "@Thomas Sykutera",
+          "src": "media/mwmgoxjvtb9a/1.jpg",
+          "media_id": "18017227133993988",
+          "title": "Xanthe - The Blood of Dawnwalker"
+        },
+        {
+          "id": "mwmgp3bks4hm",
+          "artist": "@valmulas.art",
+          "src": "media/mwmgp3bks4hm/1.jpg",
+          "media_id": "18137719346509113",
+          "title": "Table for four"
+        },
+        {
+          "id": "mwmgpf8us3kp",
+          "artist": "@Pawel Swierczynski",
+          "src": "media/mwmgpf8us3kp/1.jpg",
+          "media_id": "18140246764632372",
+          "title": "Chuckie Finster - portrait"
+        },
+        {
+          "id": "mwmgpidjkje0",
+          "artist": "@嗦两口粉",
+          "src": "media/mwmgpidjkje0/1.jpg",
+          "media_id": "17942848326399804",
+          "title": ""
+        },
+        {
+          "id": "mwmgqaov3guv",
+          "artist": "@lucascordda",
+          "src": "media/mwmgqaov3guv/1.jpg",
+          "media_id": "18123352889582946",
+          "title": "Ramon and the Dinos"
+        }
+      ],
+      "vote_story": "18080318204734994"
     }
   }
 }
