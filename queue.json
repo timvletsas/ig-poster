@@ -1397,7 +1397,21 @@
           "title": "Ramon and the Dinos"
         }
       ],
-      "vote_story": "18080318204734994"
+      "vote_story": "18080318204734994",
+      "results_id": "18139364257661697",
+      "winners": [
+        "mwmgqaov3guv",
+        "mwmgp3bks4hm",
+        "mwmgpidjkje0"
+      ],
+      "votes": [
+        0,
+        1,
+        0,
+        0,
+        15
+      ],
+      "ranked_by": "votes"
     }
   }
 }
