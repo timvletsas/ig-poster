@@ -363,14 +363,17 @@
       "id": "mwmgo7v0uoeo",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgo7v0uoeo/s_cover.jpg",
         "media/mwmgo7v0uoeo/2.jpg",
-        "media/mwmgo7v0uoeo/1.jpg"
+        "media/mwmgo7v0uoeo/1.jpg",
+        "media/mwmgo7v0uoeo/s_detail1.jpg",
+        "media/mwmgo7v0uoeo/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Hana Ad Poster”\n\nWhat detail caught your eye first? 👇\n\nHours of work in a single piece. Respect to the artist 🙌\n\n🎨 @gordei2d\n\n📩 3D artist? DM us your work to get featured on our page!\n\n#3droyals #characterdesign #3dart #3ddesign #cgi",
+      "caption": "🏆 Nominee 1 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Hana Ad Poster”\n\nWhat detail caught your eye first? 👇\n\nHours of work in a single piece. Respect to the artist 🙌\n\n🎨 @gordei2d\n\n📩 3D artist? DM us your work to get featured on our page!\n\n#3droyals #characterdesign #3dart #3ddesign #cgi",
       "artist": "@gordei2d",
       "category": "Characters",
       "scheduled_at": "2026-12-14T07:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:35:04.669Z",
       "tag_artist": true,
       "collab": true,
@@ -384,7 +387,11 @@
       "spotlight": {
         "title": "Hana Ad Poster"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-14T07:01:05.218208Z",
+      "ig_media_id": "17999215122075493",
+      "permalink": "https://www.instagram.com/p/Dg63rQVoU84/",
+      "error": null
     },
     {
       "id": "mwmgobwlle12",
