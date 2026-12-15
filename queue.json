@@ -854,16 +854,20 @@
       "id": "mwmgqfmi5lav",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgqfmi5lav/s_cover.jpg",
         "media/mwmgqfmi5lav/1.jpg",
         "media/mwmgqfmi5lav/2.jpg",
         "media/mwmgqfmi5lav/3.jpg",
-        "media/mwmgqfmi5lav/4.jpg"
+        "media/mwmgqfmi5lav/4.jpg",
+        "media/mwmgqfmi5lav/s_detail1.jpg",
+        "media/mwmgqfmi5lav/s_detail2.jpg",
+        "media/mwmgqfmi5lav/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Stylized Succubus”\n\nTag a friend who needs to see this 👀\n\nPure skill, zero shortcuts. Follow for daily 3D inspiration 👑\n\n🎨 @bozhidar_tomov\n\n🎨 Artists: DM us your best 3D work for a chance to be featured!\n\n#3droyals #3dcharacter #3dillustration #cgart #3ddesign",
+      "caption": "🏆 Nominee 2 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Stylized Succubus”\n\nTag a friend who needs to see this 👀\n\nPure skill, zero shortcuts. Follow for daily 3D inspiration 👑\n\n🎨 @bozhidar_tomov\n\n🎨 Artists: DM us your best 3D work for a chance to be featured!\n\n#3droyals #3dcharacter #3dillustration #cgart #3ddesign",
       "artist": "@bozhidar_tomov",
       "category": "Characters",
       "scheduled_at": "2026-12-15T10:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:36:48.109Z",
       "tag_artist": true,
       "collab": true,
@@ -879,7 +883,11 @@
       "spotlight": {
         "title": "Stylized Succubus"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-15T10:01:29.583271Z",
+      "ig_media_id": "18113820419570945",
+      "permalink": "https://www.instagram.com/p/Dg9xPkBjxEZ/",
+      "error": null
     },
     {
       "id": "mwmgqkrnl5o2",
