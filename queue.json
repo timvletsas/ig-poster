@@ -1091,14 +1091,18 @@
       "id": "mwmgrhh7dkt7",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgrhh7dkt7/s_cover.jpg",
         "media/mwmgrhh7dkt7/1.jpg",
-        "media/mwmgrhh7dkt7/2.jpg"
+        "media/mwmgrhh7dkt7/2.jpg",
+        "media/mwmgrhh7dkt7/s_detail1.jpg",
+        "media/mwmgrhh7dkt7/s_detail2.jpg",
+        "media/mwmgrhh7dkt7/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Just a girl”\n\nSave this for inspiration 📌\n\nTalent on another level. Follow for more like this 🚀\n\n🎨 @javierbenver\n\n👑 Want your 3D art featured here? Send us a message 📩\n\n#3droyals #characterdesign #3dartwork #digitalart #3ddesign",
+      "caption": "🏆 Nominee 5 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Just a girl”\n\nSave this for inspiration 📌\n\nTalent on another level. Follow for more like this 🚀\n\n🎨 @javierbenver\n\n👑 Want your 3D art featured here? Send us a message 📩\n\n#3droyals #characterdesign #3dartwork #digitalart #3ddesign",
       "artist": "@javierbenver",
       "category": "Characters",
       "scheduled_at": "2026-12-18T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:37:37.096Z",
       "tag_artist": true,
       "collab": true,
@@ -1112,7 +1116,11 @@
       "spotlight": {
         "title": "Just a girl"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-18T20:01:11.523559Z",
+      "ig_media_id": "17970773525985055",
+      "permalink": "https://www.instagram.com/p/DhGkUthGoSs/",
+      "error": null
     },
     {
       "id": "mwmgrl7k1uly",
