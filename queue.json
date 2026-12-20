@@ -1491,7 +1491,21 @@
           "title": "Just a girl"
         }
       ],
-      "vote_story": "17896095345457058"
+      "vote_story": "17896095345457058",
+      "results_id": "18044621735849710",
+      "winners": [
+        "mwmgrhh7dkt7",
+        "mwmgqwzq73b2",
+        "mwmgqrrb6rfc"
+      ],
+      "votes": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "ranked_by": "engagement"
     }
   }
 }
