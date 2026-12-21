@@ -229,18 +229,22 @@
       "id": "mwmgnng0gw4a",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgnng0gw4a/s_cover.jpg",
         "media/mwmgnng0gw4a/1.jpg",
         "media/mwmgnng0gw4a/2.jpg",
         "media/mwmgnng0gw4a/3.jpg",
         "media/mwmgnng0gw4a/4.jpg",
         "media/mwmgnng0gw4a/5.jpg",
-        "media/mwmgnng0gw4a/6.jpg"
+        "media/mwmgnng0gw4a/6.jpg",
+        "media/mwmgnng0gw4a/s_detail1.jpg",
+        "media/mwmgnng0gw4a/s_detail2.jpg",
+        "media/mwmgnng0gw4a/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Jack Skellinghton”\n\nHow many hours do you think this took? ⏳\n\nThe amount of care in this piece is amazing 🤯\n\n🎨 Jordi Soriano in artstation\n\n📩 3D artist? DM us your work to get featured on our page!\n\n#3droyals #characterdesign #3dartist #cgi #3dmodel",
+      "caption": "🏆 Nominee 1 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Jack Skellinghton”\n\nHow many hours do you think this took? ⏳\n\nThe amount of care in this piece is amazing 🤯\n\n🎨 Jordi Soriano in artstation\n\n📩 3D artist? DM us your work to get featured on our page!\n\n#3droyals #characterdesign #3dartist #cgi #3dmodel",
       "artist": "@Jordi Soriano",
       "category": "Characters",
       "scheduled_at": "2026-12-21T07:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:34:39.212Z",
       "tag_artist": false,
       "collab": true,
@@ -258,7 +262,11 @@
       "spotlight": {
         "title": "Jack Skellinghton"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-21T07:01:06.441039Z",
+      "ig_media_id": "18123039643796329",
+      "permalink": "https://www.instagram.com/p/DhM5Yr-DVHf/",
+      "error": null
     },
     {
       "id": "mwmgnuqxyci7",
