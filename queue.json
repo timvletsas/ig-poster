@@ -1205,17 +1205,21 @@
       "id": "mwmgrxwzxswe",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgrxwzxswe/s_cover.jpg",
         "media/mwmgrxwzxswe/1.jpg",
         "media/mwmgrxwzxswe/2.mp4",
         "media/mwmgrxwzxswe/3.jpg",
         "media/mwmgrxwzxswe/4.jpg",
-        "media/mwmgrxwzxswe/5.jpg"
+        "media/mwmgrxwzxswe/5.jpg",
+        "media/mwmgrxwzxswe/s_detail1.jpg",
+        "media/mwmgrxwzxswe/s_detail2.jpg",
+        "media/mwmgrxwzxswe/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Butler”\n\nShow the artist some love in the comments ❤️\n\nIncredible craftsmanship in every detail 🔥\n\n🎨 @egeguncu\n\n📩 3D artist? DM us your work to get featured on our page!\n\n#3droyals #characterdesign #cgi #3dart #3ddesign",
+      "caption": "🏆 Nominee 3 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Butler”\n\nShow the artist some love in the comments ❤️\n\nIncredible craftsmanship in every detail 🔥\n\n🎨 @egeguncu\n\n📩 3D artist? DM us your work to get featured on our page!\n\n#3droyals #characterdesign #cgi #3dart #3ddesign",
       "artist": "@egeguncu",
       "category": "Characters",
       "scheduled_at": "2026-12-23T06:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:37:58.739Z",
       "tag_artist": true,
       "collab": true,
@@ -1232,7 +1236,11 @@
       "spotlight": {
         "title": "Butler"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-23T06:01:05.750345Z",
+      "ig_media_id": "17974934274209098",
+      "permalink": "https://www.instagram.com/p/DhR8IJsHUCc/",
+      "error": null
     },
     {
       "id": "mwmgs635vnsl",
