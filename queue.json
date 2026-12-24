@@ -1246,16 +1246,20 @@
       "id": "mwmgs635vnsl",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgs635vnsl/s_cover.jpg",
         "media/mwmgs635vnsl/1.jpg",
         "media/mwmgs635vnsl/2.jpg",
         "media/mwmgs635vnsl/3.jpg",
-        "media/mwmgs635vnsl/4.jpg"
+        "media/mwmgs635vnsl/4.jpg",
+        "media/mwmgs635vnsl/s_detail1.jpg",
+        "media/mwmgs635vnsl/s_detail2.jpg",
+        "media/mwmgs635vnsl/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Character Portrait”\n\nRate this artwork from 1 to 10 👇\n\nFeaturing the best 3D artists out there. Follow so you never miss one 👑\n\n🎨 @David Solomon\n\n👑 Want your 3D art featured here? Send us a message 📩\n\n#3droyals #characterdesign #3ddesign #3dart #3dartist",
+      "caption": "🏆 Nominee 4 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Character Portrait”\n\nRate this artwork from 1 to 10 👇\n\nFeaturing the best 3D artists out there. Follow so you never miss one 👑\n\n🎨 @David Solomon\n\n👑 Want your 3D art featured here? Send us a message 📩\n\n#3droyals #characterdesign #3ddesign #3dart #3dartist",
       "artist": "@David Solomon",
       "category": "Characters",
       "scheduled_at": "2026-12-24T06:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:38:09.083Z",
       "tag_artist": true,
       "collab": true,
@@ -1271,7 +1275,11 @@
       "spotlight": {
         "title": "Character Portrait"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-24T06:01:06.660105Z",
+      "ig_media_id": "18069002936798583",
+      "permalink": "https://www.instagram.com/p/DhUg1GYmtps/",
+      "error": null
     },
     {
       "id": "mwmgsbhhvhzu",
