@@ -1285,18 +1285,22 @@
       "id": "mwmgsbhhvhzu",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgsbhhvhzu/s_cover.jpg",
         "media/mwmgsbhhvhzu/1.jpg",
         "media/mwmgsbhhvhzu/2.jpg",
         "media/mwmgsbhhvhzu/3.jpg",
         "media/mwmgsbhhvhzu/4.jpg",
         "media/mwmgsbhhvhzu/5.mp4",
-        "media/mwmgsbhhvhzu/6.mp4"
+        "media/mwmgsbhhvhzu/6.mp4",
+        "media/mwmgsbhhvhzu/s_detail1.jpg",
+        "media/mwmgsbhhvhzu/s_detail2.jpg",
+        "media/mwmgsbhhvhzu/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Skull Girl”\n\nMasterpiece or not? 👇\n\nYour daily dose of amazing 3D art. Follow for more 👑\n\n🎨 @Luis Servin\n\n🎨 Artists: DM us your best 3D work for a chance to be featured!\n\n#3droyals #3dcharacter #3dcommunity #3ddesign #3dartist",
+      "caption": "🏆 Nominee 5 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Skull Girl”\n\nMasterpiece or not? 👇\n\nYour daily dose of amazing 3D art. Follow for more 👑\n\n🎨 @Luis Servin\n\n🎨 Artists: DM us your best 3D work for a chance to be featured!\n\n#3droyals #3dcharacter #3dcommunity #3ddesign #3dartist",
       "artist": "@Luis Servin",
       "category": "Characters",
       "scheduled_at": "2026-12-25T20:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:38:16.416Z",
       "tag_artist": true,
       "collab": true,
@@ -1314,7 +1318,11 @@
       "spotlight": {
         "title": "Skull Girl"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-25T20:01:02.984531Z",
+      "ig_media_id": "18043321613906928",
+      "permalink": "https://www.instagram.com/p/DhYl5SBAVHd/",
+      "error": null
     }
   ],
   "cycle_cfg": {
