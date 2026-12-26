@@ -1545,6 +1545,47 @@
         1
       ],
       "ranked_by": "engagement"
+    },
+    "2026-W52": {
+      "vote_id": "18438679756151457",
+      "nominees": [
+        {
+          "id": "mwmgnng0gw4a",
+          "artist": "@Jordi Soriano",
+          "src": "media/mwmgnng0gw4a/1.jpg",
+          "media_id": "18123039643796329",
+          "title": "Jack Skellinghton"
+        },
+        {
+          "id": "mwmgrsibt5ya",
+          "artist": "@Francisca (PANCHI) Traini",
+          "src": "media/mwmgrsibt5ya/1.jpg",
+          "media_id": "17958636150305891",
+          "title": "Musical Charm"
+        },
+        {
+          "id": "mwmgrxwzxswe",
+          "artist": "@egeguncu",
+          "src": "media/mwmgrxwzxswe/1.jpg",
+          "media_id": "17974934274209098",
+          "title": "Butler"
+        },
+        {
+          "id": "mwmgs635vnsl",
+          "artist": "@David Solomon",
+          "src": "media/mwmgs635vnsl/1.jpg",
+          "media_id": "18069002936798583",
+          "title": "Character Portrait"
+        },
+        {
+          "id": "mwmgsbhhvhzu",
+          "artist": "@Luis Servin",
+          "src": "media/mwmgsbhhvhzu/1.jpg",
+          "media_id": "18043321613906928",
+          "title": "Skull Girl"
+        }
+      ],
+      "vote_story": "18118178425886597"
     }
   }
 }
