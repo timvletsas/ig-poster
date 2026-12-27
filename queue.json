@@ -1585,7 +1585,21 @@
           "title": "Skull Girl"
         }
       ],
-      "vote_story": "18118178425886597"
+      "vote_story": "18118178425886597",
+      "results_id": "18655277464020021",
+      "winners": [
+        "mwmgnng0gw4a",
+        "mwmgrxwzxswe",
+        "mwmgsbhhvhzu"
+      ],
+      "votes": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "ranked_by": "engagement"
     }
   }
 }
