@@ -598,15 +598,19 @@
       "id": "mwmgp9q43tls",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgp9q43tls/s_cover.jpg",
         "media/mwmgp9q43tls/1.jpg",
         "media/mwmgp9q43tls/2.jpg",
-        "media/mwmgp9q43tls/3.jpg"
+        "media/mwmgp9q43tls/3.jpg",
+        "media/mwmgp9q43tls/s_detail1.jpg",
+        "media/mwmgp9q43tls/s_detail2.jpg",
+        "media/mwmgp9q43tls/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Veteran of cut”\n\nMasterpiece or not? 👇\n\nBuilt polygon by polygon. Absolute mastery 💎\n\n🎨 @valmulas.art\n\n🎨 Artists: DM us your best 3D work for a chance to be featured!\n\n#3droyals #3dcharacter #3drender #3dmodel #3dcommunity",
+      "caption": "🏆 Nominee 1 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Veteran of cut”\n\nMasterpiece or not? 👇\n\nBuilt polygon by polygon. Absolute mastery 💎\n\n🎨 @valmulas.art\n\n🎨 Artists: DM us your best 3D work for a chance to be featured!\n\n#3droyals #3dcharacter #3drender #3dmodel #3dcommunity",
       "artist": "@valmulas.art",
       "category": "Characters",
       "scheduled_at": "2026-12-28T07:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:35:53.890Z",
       "tag_artist": true,
       "collab": true,
@@ -621,7 +625,11 @@
       "spotlight": {
         "title": "Veteran of cut"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-28T07:01:14.362157Z",
+      "ig_media_id": "18120711158590958",
+      "permalink": "https://www.instagram.com/p/Dhe61Z1D9ml/",
+      "error": null
     },
     {
       "id": "mwmgpf8us3kp",
