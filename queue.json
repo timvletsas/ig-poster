@@ -917,19 +917,22 @@
       "id": "mwmgqkrnl5o2",
       "type": "CAROUSEL",
       "media": [
+        "media/mwmgqkrnl5o2/s_cover.jpg",
         "media/mwmgqkrnl5o2/1.jpg",
         "media/mwmgqkrnl5o2/2.jpg",
         "media/mwmgqkrnl5o2/3.jpg",
         "media/mwmgqkrnl5o2/4.jpg",
         "media/mwmgqkrnl5o2/5.jpg",
         "media/mwmgqkrnl5o2/6.jpg",
-        "media/mwmgqkrnl5o2/7.jpg"
+        "media/mwmgqkrnl5o2/7.jpg",
+        "media/mwmgqkrnl5o2/s_detail1.jpg",
+        "media/mwmgqkrnl5o2/s_end.jpg"
       ],
-      "caption": "🏆 Nominee {nominee_no} of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Girls Sketches”\n\nVote which one do you like the most in the comments 👇\n\nProof that 3D is real art 🎨\n\n🎨 @bozhidar_tomov\n\n🎨 Are you a 3D artist and want to be featured? Send us a DM 📩\n\n#3droyals #3dcharacter #digitalart #3dartist #cgi",
+      "caption": "🏆 Nominee 3 of 5 · Artwork of the Week\n🗳 Vote on Saturday, winners revealed Sunday!\n\n“Girls Sketches”\n\nVote which one do you like the most in the comments 👇\n\nProof that 3D is real art 🎨\n\n🎨 @bozhidar_tomov\n\n🎨 Are you a 3D artist and want to be featured? Send us a DM 📩\n\n#3droyals #3dcharacter #digitalart #3dartist #cgi",
       "artist": "@bozhidar_tomov",
       "category": "Characters",
       "scheduled_at": "2026-12-30T06:00:00.000Z",
-      "status": "scheduled",
+      "status": "posted",
       "created_at": "2026-11-18T18:36:54.916Z",
       "tag_artist": true,
       "collab": true,
@@ -948,7 +951,11 @@
       "spotlight": {
         "title": "Girls Sketches"
       },
-      "nominee": true
+      "nominee": true,
+      "posted_at": "2026-12-30T06:01:19.661499Z",
+      "ig_media_id": "18207323920381118",
+      "permalink": "https://www.instagram.com/p/Dhj9tJCnZvm/",
+      "error": null
     },
     {
       "id": "mwmgqrrb6rfc",
