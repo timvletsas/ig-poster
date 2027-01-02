@@ -1639,6 +1639,47 @@
         0
       ],
       "ranked_by": "engagement"
+    },
+    "2026-W53": {
+      "vote_id": "18468053944121934",
+      "nominees": [
+        {
+          "id": "mwmgp9q43tls",
+          "artist": "@valmulas.art",
+          "src": "media/mwmgp9q43tls/1.jpg",
+          "media_id": "18120711158590958",
+          "title": "Veteran of cut"
+        },
+        {
+          "id": "mwmgpp6rns50",
+          "artist": "@嗦两口粉",
+          "src": "media/mwmgpp6rns50/1.jpg",
+          "media_id": "17931004662201159",
+          "title": "Fifty shades valentine edition"
+        },
+        {
+          "id": "mwmgqkrnl5o2",
+          "artist": "@bozhidar_tomov",
+          "src": "media/mwmgqkrnl5o2/1.jpg",
+          "media_id": "18207323920381118",
+          "title": "Girls Sketches"
+        },
+        {
+          "id": "mwmgr1y11hvh",
+          "artist": "@geison_araujo_",
+          "src": "media/mwmgr1y11hvh/1.jpg",
+          "media_id": "17935054923429535",
+          "title": "Drakula"
+        },
+        {
+          "id": "mwmgnuqxyci7",
+          "artist": "@Jordi Soriano",
+          "src": "media/mwmgnuqxyci7/1.jpg",
+          "media_id": "17953822740071603",
+          "title": "Sally 3D"
+        }
+      ],
+      "vote_story": "17965564779268187"
     }
   }
 }
